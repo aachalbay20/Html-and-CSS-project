@@ -1,0 +1,217 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:cormorant;
+    background:#f6f2eb;
+    color:#333;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+/*HERO*/
+
+.hero{
+    background:url("Header.webp")center/cover no-repeat;
+    height:100vh;
+    position:relative;
+}
+
+.hero::before, .feature::before{
+    content:"";
+    position:absolute;
+    inset:0; 
+    background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:#fff;
+    z-index:10;
+    width:700px;
+    max-width:90%;
+}
+
+.hero-content h1{
+    font-family:cormorant;
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    line-height:1.2;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    border-radius:4px;
+    transition:.3s;
+    font-size:14px;
+}
+
+.dark{
+    background:#1f2835;
+    color:#fff;
+}
+
+.light{
+    background:#fff;
+    color:#222;
+}
+
+.dark:hover{
+    background:#000;
+}
+
+.light:hover{
+    background:#d4af37;
+    color:#fff;
+} 
+
+/*COUNTRY SECTION*/
+
+.countries{
+    width:90%;
+    margin:80px auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.country-card{
+    background:#fff;
+    text-align:center;
+    padding:40px 25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.country-card:hover{
+    transform:translateY(-8px);
+} 
+
+.country-card img{
+    width:170px;
+    height:170px;
+    object-fit:contain;
+    margin:auto;
+}
+
+.country-card h2{
+    margin:20px 0;
+    font-family:cormorant;
+    font-size:36px;
+}
+
+.country-card p{
+    color:#666;
+    line-height:1.8;
+    font-size:14px;
+}
+
+.country-card a{
+    display:inline-block;
+    margin-top:20px;
+    background:#1f2835;
+    color:#fff;
+    padding:10px 24px;
+    border-radius:3px;
+}
+
+/*FEATURE*/
+
+.feature{
+    min-height:520px;
+    background:url("body1.png") center/cover;
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    align-items:center;
+    padding:70px 20px; 
+    gap:60px;
+    position: relative;
+}
+
+.feature-image img{
+    border-radius:10px;
+    height:100%;
+    width: 100%;
+    position: relative;
+}
+
+.feature-text{
+    color:#fff;
+    position: relative;
+}
+
+.feature-text h2{
+    font-size:55px;
+    font-family:Cormorant;
+    margin-bottom:20px;
+}
+
+.feature-text p{
+    line-height:1.2;
+    margin-bottom:30px;
+}
+
+
+/*RESPONSIVE*/
+
+@media(max-width:992px){
+
+.hero{
+    height:80vh;
+}
+
+.countries{
+    grid-template-columns:1fr;
+}
+
+.feature{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:600px){
+
+.hero-content h1{
+    font-size:45px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+
+.feature-text h2{
+    font-size:40px;
+}
+
+.country-card h2{
+    font-size:30px;
+}
+
+}
